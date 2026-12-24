@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Bahasa Indonesia",
   "meta": {
-    "title": "Lasoon — foto makananmu, lihat kandungannya",
-    "description": "Lasoon adalah buku harian makanan dengan analisis foto berbasis AI: kalori, protein, lemak, dan karbohidrat dari foto atau deskripsi singkat, plus saran ramah dari si berang-berang."
+    "title": "Lasoon — berang-berang memberi tahu apa yang dimakan berikutnya",
+    "description": "Foto makananmu, dan berang-berang menyarankan apa yang dimakan berikutnya. Lasoon adalah buku harian makanan dengan saran AI yang juga memperkirakan kalori, protein, lemak, dan karbohidrat."
   },
   "nav": {
     "home": "Beranda",
@@ -14,8 +14,8 @@
     "back": "Kembali ke beranda"
   },
   "home": {
-    "tagline": "Foto makananmu — lihat kandungannya",
-    "subtitle": "Foto makananmu atau ceritakan dalam beberapa kata. Lasoon memperkirakan kalori, protein, lemak, dan karbohidratnya, lalu si berang-berang menyarankan apa yang sebaiknya kamu makan berikutnya.",
+    "tagline": "Berang-berang memberi tahu apa yang dimakan berikutnya",
+    "subtitle": "Foto makananmu atau ceritakan dalam beberapa kata, lalu si berang-berang menyarankan apa yang perlu ditambahkan hari ini. Tanpa menghakimi. Lasoon juga memperkirakan kalori, protein, lemak, dan karbohidratnya.",
     "features": [
       {
         "icon": "📸",

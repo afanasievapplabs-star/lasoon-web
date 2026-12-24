@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Italiano",
   "meta": {
-    "title": "Lasoon — fotografa il tuo piatto e scopri cosa contiene",
-    "description": "Lasoon è un diario alimentare con analisi delle foto tramite IA: calorie, proteine, grassi e carboidrati da una foto o da una breve descrizione, e consigli amichevoli dal castoro."
+    "title": "Lasoon — il castoro ti dice cosa mangiare dopo",
+    "description": "Scatta una foto al tuo pasto e il castoro ti dice cosa mangiare dopo. Lasoon è un diario alimentare con consigli dell'IA che stima anche calorie, proteine, grassi e carboidrati."
   },
   "nav": {
     "home": "Home",
@@ -14,8 +14,8 @@
     "back": "Torna alla home"
   },
   "home": {
-    "tagline": "Fotografa il tuo piatto e scopri cosa contiene",
-    "subtitle": "Scatta una foto al tuo pasto o descrivilo in poche parole. Lasoon stima calorie, proteine, grassi e carboidrati, e il castoro ti suggerisce cosa mangiare dopo.",
+    "tagline": "Il castoro ti dice cosa mangiare dopo",
+    "subtitle": "Scatta una foto al tuo pasto o descrivilo in poche parole, e il castoro ti suggerisce cosa aggiungere alla giornata. Senza giudizi. Lasoon stima anche calorie, proteine, grassi e carboidrati.",
     "features": [
       {
         "icon": "📸",

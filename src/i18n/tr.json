@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Türkçe",
   "meta": {
-    "title": "Lasoon — yemeğinin fotoğrafını çek, içinde ne olduğunu gör",
-    "description": "Lasoon, yapay zekâ destekli fotoğraf analizi sunan bir yemek günlüğüdür: bir fotoğraftan ya da kısa bir açıklamadan kalori, protein, yağ ve karbonhidrat değerleri ve kunduzdan samimi tavsiyeler."
+    "title": "Lasoon — sırada ne yiyeceğini kunduz söyler",
+    "description": "Yemeğinin fotoğrafını çek, sırada ne yiyeceğini kunduz söylesin. Lasoon, yapay zekâ tavsiyeleri veren ve kalori, protein, yağ ve karbonhidratı da tahmin eden bir beslenme günlüğüdür."
   },
   "nav": {
     "home": "Ana sayfa",
@@ -14,8 +14,8 @@
     "back": "Ana sayfaya dön"
   },
   "home": {
-    "tagline": "Fotoğrafını çek — içinde ne olduğunu gör",
-    "subtitle": "Yemeğinin fotoğrafını çek ya da birkaç kelimeyle anlat. Lasoon kaloriyi, proteini, yağı ve karbonhidratı tahmin etsin; kunduz da sana sırada ne yiyebileceğini önersin.",
+    "tagline": "Sırada ne yiyeceğini kunduz söyler",
+    "subtitle": "Yemeğinin fotoğrafını çek ya da birkaç kelimeyle anlat; kunduz gününe ne ekleyebileceğini önersin. Yargılamadan. Lasoon kaloriyi, proteini, yağı ve karbonhidratı da tahmin eder.",
     "features": [
       {
         "icon": "📸",

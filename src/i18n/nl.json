@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Nederlands",
   "meta": {
-    "title": "Lasoon — maak een foto van je eten en zie wat erin zit",
-    "description": "Lasoon is een voedingsdagboek met AI-fotoanalyse: calorieën, eiwitten, vetten en koolhydraten uit een foto of een korte beschrijving, plus vriendelijk advies van de bever."
+    "title": "Lasoon — de bever vertelt je wat je hierna kunt eten",
+    "description": "Fotografeer je maaltijd en de bever vertelt je wat je hierna kunt eten. Lasoon is een voedingsdagboek met AI-advies dat ook calorieën, eiwitten, vetten en koolhydraten schat."
   },
   "nav": {
     "home": "Home",
@@ -14,8 +14,8 @@
     "back": "Terug naar home"
   },
   "home": {
-    "tagline": "Maak een foto van je eten — en zie wat erin zit",
-    "subtitle": "Fotografeer je maaltijd of beschrijf hem in een paar woorden. Lasoon schat de calorieën, eiwitten, vetten en koolhydraten, en de bever geeft je een idee voor je volgende maaltijd.",
+    "tagline": "De bever vertelt je wat je hierna kunt eten",
+    "subtitle": "Fotografeer je maaltijd of beschrijf hem in een paar woorden, en de bever geeft een idee om je dag aan te vullen. Zonder oordeel. Lasoon schat ook de calorieën, eiwitten, vetten en koolhydraten.",
     "features": [
       {
         "icon": "📸",

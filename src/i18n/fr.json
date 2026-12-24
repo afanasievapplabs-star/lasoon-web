@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Français",
   "meta": {
-    "title": "Lasoon — photographiez votre assiette, découvrez ce qu’elle contient",
-    "description": "Lasoon est un journal alimentaire avec analyse photo par IA : calories, protéines, lipides et glucides à partir d’une photo ou d’une courte description, et des conseils bienveillants du castor."
+    "title": "Lasoon — le castor vous dit quoi manger ensuite",
+    "description": "Prenez votre repas en photo et le castor vous dit quoi manger ensuite. Lasoon est un journal alimentaire avec des conseils d’IA, qui estime aussi calories, protéines, lipides et glucides."
   },
   "nav": {
     "home": "Accueil",
@@ -14,8 +14,8 @@
     "back": "Retour à l’accueil"
   },
   "home": {
-    "tagline": "Une photo de votre assiette — et vous savez ce qu’elle contient",
-    "subtitle": "Prenez votre repas en photo ou décrivez-le en quelques mots. Lasoon estime les calories, les protéines, les lipides et les glucides, et le castor vous suggère quoi manger ensuite.",
+    "tagline": "Le castor vous dit quoi manger ensuite",
+    "subtitle": "Prenez votre repas en photo ou décrivez-le en quelques mots, et le castor vous suggère quoi ajouter à votre journée. Sans jugement. Lasoon estime aussi les calories, les protéines, les lipides et les glucides.",
     "features": [
       {
         "icon": "📸",

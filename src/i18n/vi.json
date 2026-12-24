@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Tiếng Việt",
   "meta": {
-    "title": "Lasoon — chụp món ăn, biết ngay có gì bên trong",
-    "description": "Lasoon là nhật ký ăn uống với tính năng phân tích ảnh bằng AI: calo, protein, chất béo và carb từ một bức ảnh hoặc vài dòng mô tả, cùng lời khuyên thân thiện từ chú hải ly."
+    "title": "Lasoon — hải ly mách bạn nên ăn gì tiếp theo",
+    "description": "Chụp ảnh bữa ăn, hải ly mách bạn nên ăn gì tiếp theo. Lasoon là nhật ký ăn uống với lời khuyên từ AI, đồng thời ước tính calo, protein, chất béo và carb."
   },
   "nav": {
     "home": "Trang chủ",
@@ -14,8 +14,8 @@
     "back": "Quay lại trang chủ"
   },
   "home": {
-    "tagline": "Chụp món ăn — biết ngay có gì bên trong",
-    "subtitle": "Chụp ảnh bữa ăn hoặc mô tả bằng vài từ. Lasoon ước tính calo, protein, chất béo và carb, còn chú hải ly sẽ gợi ý bạn nên ăn gì tiếp theo.",
+    "tagline": "Hải ly mách bạn nên ăn gì tiếp theo",
+    "subtitle": "Chụp ảnh bữa ăn hoặc mô tả bằng vài từ, chú hải ly sẽ gợi ý nên bổ sung gì cho ngày của bạn. Không phán xét. Lasoon cũng ước tính calo, protein, chất béo và carb.",
     "features": [
       {
         "icon": "📸",

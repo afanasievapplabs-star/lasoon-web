@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Deutsch",
   "meta": {
-    "title": "Lasoon — Essen fotografieren, Inhalt sehen",
-    "description": "Lasoon ist ein Ernährungstagebuch mit KI-Fotoanalyse: Kalorien, Eiweiß, Fett und Kohlenhydrate aus einem Foto oder einer kurzen Beschreibung – dazu freundliche Tipps vom Biber."
+    "title": "Lasoon — der Biber verrät dir, was du als Nächstes isst",
+    "description": "Mach ein Foto von deiner Mahlzeit, und der Biber verrät dir, was du als Nächstes isst. Lasoon ist ein Ernährungstagebuch mit KI-Tipps, das auch Kalorien, Eiweiß, Fett und Kohlenhydrate schätzt."
   },
   "nav": {
     "home": "Startseite",
@@ -14,8 +14,8 @@
     "back": "Zurück zur Startseite"
   },
   "home": {
-    "tagline": "Essen fotografieren – sehen, was drinsteckt",
-    "subtitle": "Mach ein Foto von deiner Mahlzeit oder beschreib sie in ein paar Worten. Lasoon schätzt Kalorien, Eiweiß, Fett und Kohlenhydrate, und der Biber verrät dir, was du als Nächstes essen könntest.",
+    "tagline": "Der Biber verrät dir, was du als Nächstes isst",
+    "subtitle": "Mach ein Foto von deiner Mahlzeit oder beschreib sie in ein paar Worten, und der Biber schlägt vor, was deinen Tag gut ergänzt. Ganz ohne Tadel. Kalorien, Eiweiß, Fett und Kohlenhydrate schätzt Lasoon auch.",
     "features": [
       {
         "icon": "📸",

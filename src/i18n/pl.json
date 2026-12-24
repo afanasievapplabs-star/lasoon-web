@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "Polski",
   "meta": {
-    "title": "Lasoon — zrób zdjęcie jedzenia i zobacz, co w nim jest",
-    "description": "Lasoon to dziennik żywieniowy z analizą zdjęć przez AI: kalorie, białko, tłuszcze i węglowodany ze zdjęcia lub krótkiego opisu, a do tego przyjazne rady od bobra."
+    "title": "Lasoon — bóbr podpowie, co zjeść dalej",
+    "description": "Sfotografuj posiłek, a bóbr podpowie, co zjeść dalej. Lasoon to dziennik żywieniowy z poradami AI, który szacuje też kalorie, białko, tłuszcze i węglowodany."
   },
   "nav": {
     "home": "Strona główna",
@@ -14,8 +14,8 @@
     "back": "Wróć na stronę główną"
   },
   "home": {
-    "tagline": "Zrób zdjęcie jedzenia — zobacz, co w nim jest",
-    "subtitle": "Sfotografuj posiłek albo opisz go w kilku słowach. Lasoon oszacuje kalorie, białko, tłuszcze i węglowodany, a bóbr podpowie, co zjeść następnym razem.",
+    "tagline": "Bóbr podpowie, co zjeść dalej",
+    "subtitle": "Sfotografuj posiłek albo opisz go w kilku słowach, a bóbr doradzi, czym uzupełnić dzień. Bez oceniania. Lasoon oszacuje też kalorie, białko, tłuszcze i węglowodany.",
     "features": [
       {
         "icon": "📸",

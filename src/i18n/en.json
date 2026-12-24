@@ -3,8 +3,8 @@
   "dir": "ltr",
   "name": "English",
   "meta": {
-    "title": "Lasoon — snap your food, see what's in it",
-    "description": "Lasoon is a food diary with AI photo analysis: calories, protein, fat and carbs from a photo or a short description, and friendly advice from the beaver."
+    "title": "Lasoon — the beaver tells you what to eat next",
+    "description": "Take a photo of your meal and the beaver suggests what to eat next. Lasoon is a food diary with AI advice that also estimates calories, protein, fat and carbs."
   },
   "nav": {
     "home": "Home",
@@ -14,8 +14,8 @@
     "back": "Back to home"
   },
   "home": {
-    "tagline": "Snap your food — see what's in it",
-    "subtitle": "Take a photo of your meal or describe it in a few words. Lasoon estimates calories, protein, fat and carbs, and the beaver suggests what to eat next.",
+    "tagline": "The beaver tells you what to eat next",
+    "subtitle": "Take a photo of your meal or describe it in a few words, and the beaver suggests what to add to your day. No judgement. Lasoon estimates calories, protein, fat and carbs too.",
     "features": [
       {
         "icon": "📸",
