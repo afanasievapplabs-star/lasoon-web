@@ -1,7 +1,7 @@
 # Lasoon website
 
 Static site published with GitHub Pages from the `main` branch:
-https://ai3nutrition.github.io/web-nutrition/
+https://afanasievapplabs-star.github.io/lasoon-web/
 
 Pages: home (store links), Privacy Policy, Terms of Use — in 18 languages.
 
